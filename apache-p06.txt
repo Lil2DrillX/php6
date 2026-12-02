@@ -1,0 +1,4 @@
+# В public/.htaccess после RewriteEngine On и ПЕРЕД общим RewriteRule:
+RewriteRule ^api(?:/.*)?$ api.php [QSA,END]
+# В VirtualHost, внутри существующего Directory для public:
+CGIPassAuth On
